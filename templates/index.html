@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roommate Allocation Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link href="static/style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-gradient">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Roommate Dashboard</a>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow-lg p-5 rounded-4 text-center">
+                    <h2 class="text-primary fw-bold mb-3">Upload Student CSV</h2>
+                    <p class="text-muted mb-4">Allocate roommates automatically.</p>
+                    <form method="POST" enctype="multipart/form-data">
+                        <input type="file" name="file" class="form-control mb-3" required>
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Number of Groups (2-10)</label>
+                            <input type="number" name="n_groups" class="form-control" value="10" min="2" max="10">
+                        </div>
+                        <button type="submit" class="btn btn-gradient btn-lg w-100">
+                            <i class='bx bx-upload'></i> Allocate Now
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

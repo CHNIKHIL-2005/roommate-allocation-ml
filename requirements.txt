@@ -1,0 +1,13 @@
+roommate_flask_app/
+│
+├── app.py
+├── requirements.txt
+├── templates/
+│   ├── index.html
+│   └── result.html
+├── static/
+│   └── style.css
+├── data/
+│   └── sample_students.csv
+└── model/
+    └── clustering.py

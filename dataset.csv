@@ -1,0 +1,509 @@
+"Name, Surname",Sex,What is your nationality(ies),What language(s) do you speak?,What is your sleeptime (weekdays)?,What is your sleeptime (weekend)?,Does noise bother you?,"If at night from what time. Noise, if night what time",How often are you willing to clean the common area?,How do you rate your sharing habits?,Do you clean your dishes right after using them?,Do you mind if your roommate invites people to your flat?,Would you invite people to your flat?,How do you handle disagreements?,Are you a party-person?
+John Doe,Male,American,English,11 to midnight,midnight to 2 am,At night,10pm,Few days per week,4,Yes,No,Yes,Mediated discussion,No
+Jane Smith,Female,French,"French, English",10 to 11pm,11 to midnight,At night,11pm,Every day,5,Yes,Yes,No,Confrontation,Yes
+Alice Johnson,Female,German,"German, English",9 to 10pm,10 to 11pm,During the day,,Few days per week,3,No,No,Yes,Mediated discussion,No
+Bob Brown,Male,French,"French, English",11 to midnight,after 2am,At night,Midnight,1 day per week,2,Yes,Yes,No,Confrontation,Yes
+Charlie Davis,Male,Indian,"Hindi, English",Midnight to 2 am,after 2am,At night,Midnight,Few days per week,4,No,No,Yes,Mediated discussion,No
+Eve Wilson,Female,"American, French","English, French",10 to 11pm,Midnight to 2 am,During the day,,Every day,5,Yes,Yes,No,Confrontation,Yes
+Frank Harris,Male,Spanish,"Spanish, English",9 to 10pm,10 to 11pm,At night,9pm,Few days per week,3,No,No,Yes,Mediated discussion,No
+Grace Lee,Female,Italian,"Italian, English",8 to 9pm,9 to 10pm,At night,9pm,Few days per week,4,Yes,Yes,No,Confrontation,Yes
+Jerry Howard,Other,Italian,"Portuguese, Mandarin",after 2am,11 to midnight,During the day,11pm,Rarely,5,No,No,No,Avoidance,No
+Erica Dunn,Female,Indian,"German, Mandarin",10 to 11pm,midnight to 2 am,At night,,Every day,3,Yes,Yes,No,Avoidance,No
+Amy Taylor,Female,Spanish,"Mandarin, Italian",11 to midnight,midnight to 2 am,Never,1am,Rarely,5,No,No,Yes,Confrontation,Yes
+William Scott,Female,German,Italian,9 to 10pm,after 2am,During the day,1am,1 day per week,4,Yes,Yes,Yes,Confrontation,No
+Timothy Thompson,Female,Chinese,"Mandarin, English, Hindi",10 to 11pm,after 2am,At night,Midnight,Rarely,3,No,Yes,Yes,Confrontation,No
+Christopher Brown,Male,Japanese,Mandarin,after 2am,midnight to 2 am,At night,1am,Few days per week,3,No,Yes,No,Confrontation,Yes
+Dorothy Bell,Other,Japanese,Italian,Midnight to 2 am,11 to midnight,Never,Midnight,1 day per week,1,Yes,No,Yes,Avoidance,No
+Richard Morgan,Other,French,"Portuguese, Spanish",after 2am,after 2am,At night,11pm,1 day per week,4,No,Yes,Yes,Mediated discussion,Yes
+Kristen Gutierrez,Other,Italian,"Japanese, German",9 to 10pm,midnight to 2 am,At night,2am,Rarely,3,No,No,No,Avoidance,Yes
+Maria David,Female,Canadian,"Hindi, Mandarin, German",9 to 10pm,after 2am,Never,2am,1 day per week,5,Yes,Yes,Yes,Mediated discussion,No
+Christopher Andersen,Other,Italian,"Spanish, German, French",9 to 10pm,10 to 11pm,Never,11pm,Few days per week,4,No,Yes,Yes,Avoidance,No
+David Fitzpatrick,Female,Spanish,"German, Spanish",Midnight to 2 am,midnight to 2 am,During the day,10pm,Few days per week,1,Yes,Yes,No,Avoidance,Yes
+Bobby Wallace,Other,Italian,"Italian, Portuguese, German",11 to midnight,11 to midnight,At night,1am,Few days per week,3,Yes,No,Yes,Avoidance,No
+Charles White,Female,Spanish,Hindi,Midnight to 2 am,10 to 11pm,At night,10pm,Rarely,2,No,No,Yes,Mediated discussion,Yes
+Robert Cooke,Other,German,German,9 to 10pm,after 2am,At night,,Rarely,3,Yes,No,Yes,Mediated discussion,Yes
+Leslie Potts,Male,Chinese,"Mandarin, English, French",after 2am,10 to 11pm,At night,2am,Every day,1,Yes,No,No,Mediated discussion,Yes
+Sandra Smith,Other,Chinese,"Japanese, German, Italian",Midnight to 2 am,after 2am,At night,Midnight,1 day per week,3,Yes,Yes,No,Avoidance,Yes
+Roger Brown,Female,Indian,"English, Italian",10 to 11pm,10 to 11pm,During the day,2am,1 day per week,4,No,No,Yes,Mediated discussion,No
+Mark Patton,Female,Brazilian,"French, Portuguese, Hindi",9 to 10pm,after 2am,At night,10pm,Rarely,1,No,No,Yes,Mediated discussion,Yes
+Stacey Massey,Female,French,Japanese,11 to midnight,11 to midnight,During the day,10pm,1 day per week,2,Yes,No,Yes,Confrontation,Yes
+Carl Mullins,Other,Japanese,"Mandarin, Portuguese, German",after 2am,midnight to 2 am,At night,,Rarely,2,Yes,Yes,No,Confrontation,Yes
+Jennifer Jefferson,Female,French,"Italian, German",11 to midnight,after 2am,At night,,1 day per week,1,Yes,No,No,Confrontation,Yes
+Kelsey Shah,Male,Italian,"Italian, Spanish",after 2am,after 2am,During the day,,Rarely,5,Yes,Yes,No,Confrontation,No
+Eric Wells,Other,Chinese,English,11 to midnight,11 to midnight,Never,2am,Rarely,2,Yes,No,Yes,Avoidance,Yes
+Randy Mathews,Male,Brazilian,French,Midnight to 2 am,after 2am,During the day,10pm,1 day per week,3,No,Yes,Yes,Avoidance,No
+Christopher Singleton,Male,Spanish,"Japanese, English, Spanish",11 to midnight,10 to 11pm,During the day,,Rarely,3,Yes,No,No,Confrontation,No
+Patrick Jenkins,Female,German,"Italian, Spanish",9 to 10pm,after 2am,Never,2am,Few days per week,3,No,Yes,Yes,Confrontation,Yes
+Bradley Pena,Female,Japanese,"Spanish, Italian, Japanese",11 to midnight,after 2am,At night,11pm,Few days per week,3,Yes,No,Yes,Avoidance,No
+Eric Watson,Male,Spanish,"German, Spanish, Italian",9 to 10pm,11 to midnight,At night,2am,Rarely,5,Yes,Yes,Yes,Confrontation,No
+Cory Morgan,Female,Spanish,Spanish,11 to midnight,10 to 11pm,Never,,Few days per week,3,Yes,Yes,No,Avoidance,Yes
+Brandi Lewis,Other,French,English,Midnight to 2 am,11 to midnight,At night,,1 day per week,3,No,Yes,Yes,Confrontation,No
+April Rodriguez,Male,French,"Spanish, English, Italian",11 to midnight,midnight to 2 am,At night,11pm,Every day,1,Yes,No,Yes,Avoidance,Yes
+Courtney May,Other,Brazilian,"Spanish, English, German",Midnight to 2 am,10 to 11pm,At night,11pm,Every day,2,Yes,No,No,Mediated discussion,Yes
+Jesse Harrison,Female,Spanish,"Japanese, German",10 to 11pm,after 2am,At night,11pm,Rarely,1,No,No,Yes,Mediated discussion,No
+Kathryn Wang,Female,Chinese,"Spanish, Portuguese, Italian",Midnight to 2 am,11 to midnight,During the day,1am,Every day,1,No,No,Yes,Mediated discussion,Yes
+Angela Stark,Other,Spanish,"Italian, German",after 2am,after 2am,At night,2am,1 day per week,1,No,Yes,No,Confrontation,No
+Natalie Smith,Other,Spanish,"Spanish, German",Midnight to 2 am,11 to midnight,Never,,Rarely,1,No,Yes,No,Confrontation,Yes
+Amy Parks,Female,Italian,"Spanish, Mandarin, Portuguese",9 to 10pm,10 to 11pm,During the day,2am,1 day per week,5,Yes,No,Yes,Confrontation,Yes
+Alexis Wilson,Other,Chinese,"Spanish, Japanese",Midnight to 2 am,midnight to 2 am,During the day,2am,Every day,5,No,Yes,Yes,Avoidance,No
+Brett Williams,Male,Brazilian,"Italian, English",11 to midnight,after 2am,Never,11pm,Few days per week,4,Yes,Yes,No,Mediated discussion,Yes
+Laura Orozco,Female,Canadian,Hindi,9 to 10pm,midnight to 2 am,At night,2am,1 day per week,1,Yes,No,No,Mediated discussion,No
+Theresa Ramirez,Female,Indian,French,Midnight to 2 am,after 2am,During the day,1am,Every day,4,Yes,No,Yes,Mediated discussion,No
+Andrea Rice,Other,Chinese,"German, Portuguese",after 2am,after 2am,At night,2am,Every day,4,No,No,No,Avoidance,No
+Elizabeth Lopez,Other,Brazilian,English,Midnight to 2 am,10 to 11pm,Never,10pm,Rarely,3,No,No,Yes,Avoidance,No
+Edward Washington,Male,Spanish,"Portuguese, Japanese, Spanish",11 to midnight,midnight to 2 am,During the day,2am,Few days per week,3,Yes,Yes,No,Avoidance,Yes
+Karen Bolton,Male,Spanish,"Portuguese, Hindi, English",10 to 11pm,10 to 11pm,During the day,10pm,Rarely,3,Yes,No,Yes,Mediated discussion,Yes
+Gregory Escobar,Other,Canadian,"English, German, Hindi",Midnight to 2 am,11 to midnight,During the day,11pm,Rarely,2,No,Yes,No,Mediated discussion,No
+Charles Myers,Male,Italian,"Mandarin, Italian",10 to 11pm,midnight to 2 am,During the day,,1 day per week,2,Yes,No,No,Avoidance,No
+Ann Martinez,Female,Brazilian,French,11 to midnight,10 to 11pm,During the day,11pm,Rarely,1,No,No,Yes,Confrontation,No
+Cody Lynch,Male,Chinese,Portuguese,after 2am,after 2am,At night,2am,Few days per week,3,No,Yes,No,Avoidance,No
+Raven West,Female,French,"German, Spanish, Portuguese",11 to midnight,11 to midnight,Never,10pm,1 day per week,1,Yes,Yes,No,Confrontation,No
+James Graham,Other,American,"English, Hindi, Japanese",after 2am,10 to 11pm,Never,1am,Every day,2,No,No,No,Mediated discussion,Yes
+John Weber,Female,Spanish,"French, Italian, Mandarin",after 2am,after 2am,At night,,Few days per week,5,No,No,No,Avoidance,Yes
+Emily Marshall,Female,Japanese,"English, Hindi, Japanese",9 to 10pm,midnight to 2 am,At night,10pm,1 day per week,4,No,Yes,No,Confrontation,No
+Amber Sanchez,Male,Brazilian,"Japanese, Portuguese",10 to 11pm,10 to 11pm,At night,10pm,Rarely,4,Yes,Yes,Yes,Avoidance,No
+Leslie Casey,Male,Brazilian,Hindi,9 to 10pm,11 to midnight,During the day,10pm,Every day,2,No,No,Yes,Mediated discussion,No
+Steven Greer,Other,American,German,Midnight to 2 am,midnight to 2 am,During the day,2am,Rarely,4,Yes,No,No,Mediated discussion,Yes
+Joseph Montgomery,Female,German,"Mandarin, English",10 to 11pm,10 to 11pm,During the day,10pm,Rarely,4,No,No,No,Mediated discussion,Yes
+David Alexander,Other,American,"Japanese, German, English",Midnight to 2 am,10 to 11pm,At night,11pm,Few days per week,4,No,No,No,Mediated discussion,Yes
+Christopher Miller,Other,German,German,after 2am,midnight to 2 am,Never,10pm,Few days per week,1,Yes,No,No,Confrontation,Yes
+Jamie Cooper,Female,American,"Italian, German",10 to 11pm,11 to midnight,During the day,11pm,Few days per week,1,Yes,No,No,Confrontation,Yes
+Lisa Gonzales,Female,American,"Italian, French",10 to 11pm,midnight to 2 am,At night,10pm,1 day per week,1,No,No,No,Avoidance,No
+Bonnie Smith,Female,French,Mandarin,after 2am,midnight to 2 am,During the day,11pm,Few days per week,5,Yes,No,No,Mediated discussion,Yes
+Samantha Webb,Other,American,"Portuguese, Japanese",after 2am,11 to midnight,During the day,1am,1 day per week,1,Yes,Yes,No,Confrontation,No
+William Jackson,Male,Spanish,"Spanish, Italian",after 2am,11 to midnight,During the day,11pm,Rarely,3,Yes,Yes,Yes,Avoidance,No
+Olivia Adams,Female,Brazilian,"Hindi, Japanese, Italian",11 to midnight,after 2am,During the day,,Few days per week,1,No,No,Yes,Confrontation,No
+Jennifer Waters,Other,Canadian,"German, Hindi, Mandarin",Midnight to 2 am,10 to 11pm,Never,Midnight,Rarely,5,No,Yes,Yes,Confrontation,Yes
+Charles Crawford,Other,American,Japanese,10 to 11pm,after 2am,During the day,2am,Few days per week,1,No,No,Yes,Confrontation,Yes
+Mackenzie Alexander,Male,Chinese,"German, Hindi",9 to 10pm,midnight to 2 am,At night,Midnight,Few days per week,5,Yes,No,Yes,Confrontation,Yes
+Nicole Hall,Female,Indian,"Hindi, Portuguese",after 2am,after 2am,Never,10pm,Every day,2,No,No,No,Confrontation,Yes
+Maria Little,Female,French,"English, Hindi",11 to midnight,10 to 11pm,At night,2am,Few days per week,2,Yes,Yes,No,Confrontation,No
+Jacob Meyers,Female,Brazilian,"English, French, German",9 to 10pm,11 to midnight,At night,11pm,Every day,1,No,Yes,No,Avoidance,Yes
+Edward Henry,Female,Italian,"Hindi, Mandarin",after 2am,11 to midnight,During the day,,Every day,1,Yes,No,No,Confrontation,No
+Blake Thomas,Male,Chinese,Spanish,9 to 10pm,after 2am,Never,,1 day per week,5,Yes,Yes,Yes,Confrontation,No
+Seth Stokes,Female,Indian,Mandarin,after 2am,midnight to 2 am,Never,10pm,1 day per week,3,Yes,No,Yes,Confrontation,Yes
+Laura Ball,Male,Chinese,Mandarin,9 to 10pm,10 to 11pm,Never,2am,Every day,3,No,Yes,No,Confrontation,No
+Ernest Miller,Male,Chinese,"Hindi, English",9 to 10pm,11 to midnight,During the day,1am,1 day per week,2,No,No,Yes,Mediated discussion,No
+Curtis Garcia,Other,German,"Italian, Portuguese",9 to 10pm,midnight to 2 am,At night,Midnight,1 day per week,2,No,Yes,No,Mediated discussion,No
+James Lewis,Male,American,"Italian, Spanish",10 to 11pm,midnight to 2 am,At night,10pm,Rarely,5,Yes,No,No,Mediated discussion,Yes
+Karen Martinez,Female,Brazilian,"Portuguese, Japanese, Mandarin",Midnight to 2 am,11 to midnight,At night,11pm,Few days per week,4,Yes,No,No,Avoidance,Yes
+Jesus Fields,Other,Canadian,Spanish,after 2am,11 to midnight,Never,10pm,Every day,4,Yes,No,No,Mediated discussion,Yes
+Lisa Smith,Female,Spanish,"English, French, Mandarin",10 to 11pm,after 2am,During the day,,1 day per week,3,No,No,No,Avoidance,No
+Jodi Gordon,Other,Japanese,"Italian, Hindi",11 to midnight,11 to midnight,Never,11pm,Every day,1,No,No,Yes,Avoidance,No
+Karen Fuentes,Female,Chinese,"German, Italian",10 to 11pm,10 to 11pm,During the day,11pm,Rarely,3,Yes,No,Yes,Avoidance,Yes
+Jacob Kelley,Male,Indian,French,Midnight to 2 am,after 2am,During the day,,Rarely,3,No,Yes,Yes,Avoidance,No
+Lee Allen,Male,Canadian,French,Midnight to 2 am,10 to 11pm,At night,10pm,Rarely,1,No,Yes,Yes,Avoidance,No
+Margaret Jackson,Other,Spanish,"Hindi, Spanish",11 to midnight,after 2am,Never,,1 day per week,4,No,No,Yes,Confrontation,Yes
+Robert Willis,Male,American,"Japanese, Spanish",9 to 10pm,11 to midnight,At night,1am,Every day,4,Yes,Yes,No,Avoidance,No
+Andrew Wong,Other,Spanish,French,after 2am,after 2am,At night,10pm,Rarely,3,Yes,Yes,No,Avoidance,Yes
+Emily White,Female,Indian,"Japanese, Portuguese",after 2am,11 to midnight,Never,11pm,Every day,2,Yes,No,No,Mediated discussion,Yes
+Carol Woodward,Female,Spanish,"Hindi, Portuguese, Spanish",Midnight to 2 am,midnight to 2 am,At night,1am,Rarely,2,No,Yes,No,Mediated discussion,No
+Donna Brooks,Male,Canadian,Mandarin,10 to 11pm,11 to midnight,During the day,Midnight,Rarely,5,No,Yes,No,Mediated discussion,No
+Jennifer Warren,Male,French,Portuguese,after 2am,midnight to 2 am,Never,2am,Every day,4,No,Yes,Yes,Confrontation,No
+Thomas Schultz,Female,Spanish,Spanish,after 2am,midnight to 2 am,Never,Midnight,Rarely,5,No,Yes,No,Mediated discussion,No
+Christine Price,Female,Japanese,English,10 to 11pm,after 2am,During the day,,1 day per week,3,Yes,No,Yes,Confrontation,Yes
+Kelly Webb,Female,German,"French, Spanish",9 to 10pm,11 to midnight,Never,10pm,1 day per week,5,No,No,No,Mediated discussion,Yes
+Angela Knight,Other,Spanish,"Italian, Spanish, Portuguese",after 2am,10 to 11pm,At night,Midnight,Rarely,2,Yes,Yes,No,Avoidance,No
+Teresa Simmons,Male,Chinese,"French, Mandarin",10 to 11pm,10 to 11pm,Never,Midnight,1 day per week,3,No,Yes,Yes,Confrontation,Yes
+Elizabeth George,Other,Indian,"German, English",after 2am,11 to midnight,Never,,Every day,1,Yes,No,Yes,Mediated discussion,Yes
+Sheila Bentley,Female,Indian,Spanish,after 2am,midnight to 2 am,Never,10pm,Rarely,5,Yes,Yes,Yes,Confrontation,No
+Jamie Chapman,Other,German,"Portuguese, French, Spanish",11 to midnight,11 to midnight,Never,10pm,Rarely,2,Yes,Yes,No,Avoidance,No
+Lisa Cummings,Other,Spanish,Hindi,11 to midnight,midnight to 2 am,During the day,,Every day,3,No,Yes,No,Mediated discussion,Yes
+Lynn Watson,Male,Italian,"Italian, English",11 to midnight,midnight to 2 am,Never,11pm,Few days per week,4,No,Yes,Yes,Mediated discussion,No
+Patrick Martinez,Other,German,"French, Italian",10 to 11pm,midnight to 2 am,During the day,Midnight,Rarely,5,No,Yes,No,Avoidance,Yes
+Nicole Kelly,Male,Italian,Spanish,10 to 11pm,10 to 11pm,Never,11pm,Every day,3,No,Yes,Yes,Avoidance,No
+Ashley Mcbride,Other,Chinese,German,10 to 11pm,10 to 11pm,At night,2am,Few days per week,1,No,No,No,Avoidance,Yes
+Jennifer Murphy,Other,Canadian,Portuguese,after 2am,after 2am,During the day,Midnight,Every day,1,Yes,Yes,Yes,Mediated discussion,Yes
+Cassandra Williamson,Female,Indian,Italian,11 to midnight,after 2am,Never,11pm,Rarely,1,Yes,Yes,Yes,Avoidance,Yes
+Anna Phillips,Female,Spanish,"Mandarin, Spanish, Japanese",11 to midnight,11 to midnight,During the day,,1 day per week,2,Yes,Yes,Yes,Mediated discussion,No
+Roberta Watson,Male,Spanish,"French, Mandarin",11 to midnight,11 to midnight,Never,10pm,Few days per week,5,Yes,Yes,Yes,Confrontation,No
+Tiffany Parks,Male,Brazilian,"English, Mandarin, French",10 to 11pm,10 to 11pm,Never,,Few days per week,1,No,Yes,No,Mediated discussion,Yes
+Jason Pratt,Other,Spanish,English,11 to midnight,11 to midnight,At night,,1 day per week,2,No,No,Yes,Avoidance,No
+Kelly Jackson,Other,Canadian,"Japanese, Portuguese",after 2am,11 to midnight,During the day,2am,Few days per week,1,No,Yes,No,Mediated discussion,No
+Spencer Harris,Male,Spanish,"Portuguese, Japanese, German",Midnight to 2 am,10 to 11pm,Never,1am,Every day,2,Yes,Yes,No,Avoidance,No
+Jennifer Snyder,Other,Japanese,"Spanish, French, English",10 to 11pm,11 to midnight,Never,Midnight,Rarely,5,No,Yes,Yes,Mediated discussion,Yes
+Kristina Lopez,Female,Spanish,"Hindi, German",10 to 11pm,midnight to 2 am,At night,11pm,Every day,3,No,Yes,Yes,Mediated discussion,Yes
+Christine Harrison,Female,Spanish,Hindi,9 to 10pm,10 to 11pm,During the day,Midnight,1 day per week,4,No,No,No,Mediated discussion,No
+Rebecca Cowan,Male,Indian,Spanish,9 to 10pm,midnight to 2 am,During the day,,1 day per week,2,Yes,Yes,No,Avoidance,Yes
+Susan Rice,Other,French,"English, German, Portuguese",11 to midnight,10 to 11pm,At night,,1 day per week,1,Yes,No,Yes,Mediated discussion,No
+David Smith,Female,Indian,"Portuguese, Spanish, Mandarin",Midnight to 2 am,midnight to 2 am,At night,10pm,Every day,4,No,No,Yes,Mediated discussion,No
+Stephen Skinner,Other,Italian,German,10 to 11pm,midnight to 2 am,At night,,Few days per week,1,No,No,Yes,Mediated discussion,No
+Ralph Velez,Male,French,"Portuguese, Japanese",11 to midnight,10 to 11pm,At night,11pm,Every day,4,Yes,Yes,No,Confrontation,Yes
+Jared Woods,Female,Spanish,"Japanese, Portuguese",10 to 11pm,11 to midnight,At night,11pm,Few days per week,4,No,Yes,Yes,Avoidance,Yes
+Brandon Morris,Male,Indian,Mandarin,9 to 10pm,10 to 11pm,At night,Midnight,1 day per week,4,Yes,Yes,No,Mediated discussion,Yes
+Lawrence Mendoza,Male,French,Portuguese,9 to 10pm,midnight to 2 am,At night,2am,Every day,5,Yes,Yes,Yes,Mediated discussion,No
+Victoria Khan,Female,German,French,Midnight to 2 am,11 to midnight,During the day,11pm,Few days per week,4,No,Yes,No,Avoidance,No
+Bryan Terrell,Other,French,"Italian, Mandarin",11 to midnight,midnight to 2 am,During the day,2am,1 day per week,2,No,Yes,Yes,Avoidance,Yes
+Sabrina Thomas,Male,American,"Spanish, Mandarin, French",Midnight to 2 am,10 to 11pm,During the day,,Few days per week,3,Yes,No,Yes,Mediated discussion,No
+Ryan Barnett,Female,American,"Hindi, Italian, English",9 to 10pm,10 to 11pm,Never,Midnight,Rarely,3,No,No,No,Avoidance,Yes
+Karen Gonzalez,Other,French,Hindi,after 2am,midnight to 2 am,Never,,Rarely,1,Yes,Yes,No,Mediated discussion,No
+Melissa Mckinney,Other,Italian,"Portuguese, French, English",9 to 10pm,after 2am,During the day,2am,Rarely,1,No,No,No,Confrontation,Yes
+Paul Walters,Other,American,"Spanish, Japanese, German",11 to midnight,10 to 11pm,Never,2am,Rarely,5,Yes,No,No,Confrontation,No
+Jenna Brown,Male,Japanese,Mandarin,Midnight to 2 am,midnight to 2 am,During the day,10pm,Every day,2,No,Yes,No,Confrontation,Yes
+Julie Barron,Other,Indian,"French, Italian, Mandarin",Midnight to 2 am,10 to 11pm,At night,11pm,1 day per week,5,No,No,No,Avoidance,No
+Cynthia Salazar,Male,French,"Hindi, English",11 to midnight,10 to 11pm,Never,10pm,Few days per week,4,Yes,No,Yes,Mediated discussion,No
+Michael Greene,Male,American,"English, Spanish, Portuguese",Midnight to 2 am,10 to 11pm,Never,Midnight,Every day,4,Yes,Yes,Yes,Confrontation,No
+Diana Ortega,Female,American,"Spanish, Mandarin, Hindi",11 to midnight,10 to 11pm,At night,1am,Few days per week,4,Yes,No,No,Confrontation,No
+James Martin,Other,Chinese,Japanese,11 to midnight,after 2am,At night,2am,Few days per week,5,Yes,No,No,Mediated discussion,Yes
+Judy Wilson,Female,French,French,9 to 10pm,after 2am,At night,2am,Few days per week,2,No,No,Yes,Confrontation,Yes
+Timothy Baker,Other,German,Italian,11 to midnight,10 to 11pm,Never,10pm,Every day,1,No,No,Yes,Mediated discussion,No
+Stephanie Daniels,Male,Indian,"Hindi, Spanish",9 to 10pm,10 to 11pm,Never,11pm,Every day,1,Yes,No,No,Confrontation,No
+Brad Murray,Female,Canadian,Hindi,9 to 10pm,10 to 11pm,Never,10pm,1 day per week,1,Yes,No,No,Confrontation,No
+Lisa Peterson,Female,German,Japanese,9 to 10pm,10 to 11pm,During the day,1am,Rarely,4,No,No,Yes,Mediated discussion,No
+Scott Oliver,Female,French,German,Midnight to 2 am,after 2am,Never,2am,Rarely,2,Yes,No,Yes,Confrontation,No
+Tony Payne,Other,Italian,"Spanish, English, Italian",11 to midnight,11 to midnight,Never,,Few days per week,4,Yes,Yes,No,Mediated discussion,No
+Emily Campbell,Male,Canadian,"Mandarin, Hindi, Spanish",10 to 11pm,10 to 11pm,At night,,1 day per week,2,Yes,Yes,No,Mediated discussion,No
+Caitlyn Boyer,Male,German,"Japanese, English, Italian",11 to midnight,after 2am,At night,1am,Few days per week,4,No,No,Yes,Avoidance,No
+Robert Walker,Male,American,Italian,Midnight to 2 am,midnight to 2 am,During the day,Midnight,1 day per week,2,No,Yes,No,Confrontation,No
+Julie Hayes,Female,German,"German, English, French",Midnight to 2 am,10 to 11pm,Never,,Few days per week,5,Yes,Yes,No,Avoidance,Yes
+Teresa Maxwell,Other,American,"Hindi, Mandarin, Spanish",9 to 10pm,midnight to 2 am,During the day,1am,Every day,1,Yes,No,No,Mediated discussion,No
+Paul Long,Other,Indian,"French, Portuguese, Hindi",10 to 11pm,10 to 11pm,During the day,Midnight,Few days per week,5,No,Yes,Yes,Confrontation,No
+John Gonzalez,Male,German,English,10 to 11pm,midnight to 2 am,Never,1am,1 day per week,3,No,Yes,Yes,Avoidance,No
+Isabel Gomez,Female,Chinese,"English, Japanese, German",10 to 11pm,10 to 11pm,During the day,,Few days per week,3,Yes,Yes,No,Confrontation,Yes
+Corey Rogers,Female,French,Italian,after 2am,10 to 11pm,Never,11pm,Few days per week,1,Yes,No,Yes,Avoidance,Yes
+Charles Carr,Male,American,Mandarin,9 to 10pm,after 2am,At night,Midnight,1 day per week,1,No,Yes,No,Confrontation,No
+Sara Lawson,Other,Indian,"Japanese, Portuguese, German",9 to 10pm,11 to midnight,At night,11pm,Every day,3,No,Yes,Yes,Avoidance,Yes
+Stephanie Carter,Other,Chinese,"Portuguese, Hindi, Italian",11 to midnight,11 to midnight,Never,2am,1 day per week,1,No,No,No,Avoidance,No
+Jason Cobb,Other,French,"Spanish, English",11 to midnight,10 to 11pm,Never,10pm,1 day per week,1,No,No,No,Mediated discussion,Yes
+Joshua Hester,Male,Spanish,Portuguese,after 2am,11 to midnight,At night,,Every day,5,No,No,No,Confrontation,Yes
+Samantha King,Male,American,Hindi,11 to midnight,11 to midnight,Never,11pm,Every day,2,No,No,No,Mediated discussion,No
+Mason Gibbs,Other,Canadian,"French, Mandarin",10 to 11pm,after 2am,During the day,2am,Few days per week,5,Yes,No,Yes,Avoidance,No
+Stephanie Brennan,Other,Spanish,Hindi,11 to midnight,after 2am,At night,1am,Every day,4,No,Yes,Yes,Mediated discussion,Yes
+Michelle Harris,Other,Canadian,"French, German, Hindi",Midnight to 2 am,after 2am,During the day,1am,Few days per week,5,No,No,No,Mediated discussion,Yes
+Evan Valencia,Male,German,"English, German, Spanish",10 to 11pm,10 to 11pm,Never,10pm,Few days per week,2,Yes,No,Yes,Avoidance,No
+Samantha Sellers,Female,French,"Japanese, Portuguese, German",Midnight to 2 am,11 to midnight,At night,2am,1 day per week,4,No,No,No,Mediated discussion,Yes
+Christopher Farrell,Male,Italian,"English, French, Mandarin",Midnight to 2 am,11 to midnight,During the day,11pm,Every day,2,No,No,No,Avoidance,No
+Christopher Edwards,Female,American,Italian,10 to 11pm,midnight to 2 am,During the day,1am,1 day per week,2,Yes,No,Yes,Confrontation,Yes
+Charles Francis,Male,Spanish,German,Midnight to 2 am,midnight to 2 am,Never,Midnight,1 day per week,1,No,No,No,Avoidance,Yes
+George Ruiz,Female,Brazilian,Portuguese,11 to midnight,11 to midnight,Never,Midnight,1 day per week,3,No,No,No,Avoidance,No
+Zachary Kelly,Female,American,"Hindi, Mandarin",after 2am,11 to midnight,At night,,Few days per week,3,No,No,No,Avoidance,Yes
+Bonnie Pace,Other,Canadian,"Mandarin, Hindi, Portuguese",10 to 11pm,midnight to 2 am,During the day,,Every day,4,Yes,Yes,Yes,Confrontation,No
+Kellie Powers,Other,German,"Hindi, Portuguese, English",after 2am,11 to midnight,Never,2am,Rarely,3,Yes,Yes,No,Mediated discussion,Yes
+Rebecca Boyd,Male,American,"Italian, French, German",9 to 10pm,10 to 11pm,During the day,Midnight,Few days per week,5,No,No,No,Confrontation,No
+John Hicks,Other,Italian,"Spanish, Portuguese",Midnight to 2 am,10 to 11pm,Never,Midnight,Rarely,2,No,No,Yes,Avoidance,Yes
+Lori Gomez,Female,Brazilian,German,10 to 11pm,midnight to 2 am,Never,Midnight,1 day per week,5,No,Yes,No,Avoidance,No
+Nathaniel Sanchez,Male,French,French,11 to midnight,midnight to 2 am,During the day,11pm,Every day,4,Yes,Yes,No,Mediated discussion,Yes
+Emily Kirk,Other,Canadian,"Spanish, Mandarin, German",after 2am,midnight to 2 am,During the day,2am,1 day per week,5,No,No,No,Mediated discussion,Yes
+Heather Harrison,Other,Indian,"German, Italian",Midnight to 2 am,after 2am,During the day,10pm,Rarely,5,No,No,Yes,Mediated discussion,No
+Steven Garcia,Other,German,"Japanese, English",after 2am,midnight to 2 am,During the day,,Few days per week,3,Yes,Yes,No,Confrontation,Yes
+Megan Mann,Other,Spanish,"German, English, Japanese",after 2am,midnight to 2 am,During the day,,Few days per week,3,No,Yes,Yes,Confrontation,Yes
+Maria Mills,Other,American,"French, German, Italian",9 to 10pm,10 to 11pm,Never,11pm,Rarely,5,No,No,Yes,Mediated discussion,No
+Sarah Harris,Female,Indian,"German, French, Spanish",after 2am,midnight to 2 am,Never,,Rarely,2,Yes,Yes,No,Mediated discussion,Yes
+Emily Chapman,Other,Brazilian,"Hindi, German",9 to 10pm,10 to 11pm,At night,Midnight,Rarely,3,Yes,No,Yes,Avoidance,No
+Luis Dawson,Female,French,German,after 2am,midnight to 2 am,At night,1am,Every day,5,No,No,Yes,Mediated discussion,Yes
+Lawrence Porter,Female,Spanish,"German, Portuguese",9 to 10pm,10 to 11pm,Never,2am,Every day,4,No,Yes,No,Mediated discussion,Yes
+Stephanie Chen,Other,American,Japanese,9 to 10pm,11 to midnight,Never,1am,Few days per week,3,No,Yes,Yes,Mediated discussion,No
+Michael Gonzalez,Female,Indian,"Japanese, Italian, Portuguese",11 to midnight,10 to 11pm,During the day,,1 day per week,4,No,Yes,Yes,Mediated discussion,No
+Patricia Snyder,Female,Italian,"Hindi, Mandarin, Spanish",10 to 11pm,midnight to 2 am,During the day,,Few days per week,5,No,No,Yes,Avoidance,Yes
+Deanna Barajas,Female,French,Italian,9 to 10pm,10 to 11pm,Never,,Few days per week,4,No,No,Yes,Avoidance,Yes
+Rebecca Morgan,Other,Spanish,"German, Mandarin, Portuguese",11 to midnight,10 to 11pm,At night,2am,1 day per week,5,No,Yes,No,Mediated discussion,No
+Alexandria Hughes,Other,Brazilian,Japanese,9 to 10pm,10 to 11pm,During the day,1am,Rarely,3,No,No,No,Confrontation,Yes
+Michael Brown,Male,French,Japanese,after 2am,11 to midnight,At night,1am,Every day,1,No,Yes,Yes,Confrontation,No
+Mary Carter,Other,American,Spanish,Midnight to 2 am,after 2am,During the day,2am,Few days per week,4,Yes,No,No,Mediated discussion,No
+Ivan Campbell,Female,German,"Japanese, Mandarin, Portuguese",10 to 11pm,11 to midnight,During the day,10pm,Few days per week,3,Yes,Yes,Yes,Mediated discussion,Yes
+Joel Silva,Female,Indian,Japanese,after 2am,11 to midnight,Never,2am,1 day per week,4,No,Yes,No,Mediated discussion,Yes
+Sean Smith,Male,Indian,"Mandarin, Japanese, Spanish",Midnight to 2 am,10 to 11pm,Never,2am,Few days per week,4,No,Yes,No,Avoidance,Yes
+Aaron Chapman,Male,Canadian,Italian,after 2am,10 to 11pm,At night,,Rarely,2,Yes,Yes,Yes,Confrontation,Yes
+David Wade,Other,Brazilian,"Mandarin, Hindi, Spanish",11 to midnight,10 to 11pm,At night,Midnight,Rarely,2,Yes,No,No,Mediated discussion,Yes
+Brooke Smith,Male,Japanese,"French, Italian, Mandarin",11 to midnight,10 to 11pm,Never,Midnight,Rarely,5,Yes,Yes,No,Avoidance,Yes
+Thomas Bass,Female,German,"German, Spanish, Mandarin",after 2am,after 2am,Never,,Rarely,5,No,Yes,Yes,Mediated discussion,No
+Elizabeth Le,Other,Chinese,French,10 to 11pm,midnight to 2 am,At night,Midnight,1 day per week,3,No,No,No,Avoidance,Yes
+William White,Male,Spanish,"Japanese, Spanish",9 to 10pm,midnight to 2 am,During the day,Midnight,Every day,5,No,Yes,No,Avoidance,Yes
+Meghan Hernandez,Male,Spanish,German,11 to midnight,after 2am,At night,2am,Every day,5,Yes,No,Yes,Avoidance,No
+Christopher Morales,Female,Canadian,"Mandarin, Italian",9 to 10pm,10 to 11pm,Never,2am,Every day,2,No,Yes,Yes,Confrontation,No
+Paul Gilmore,Other,American,Japanese,9 to 10pm,midnight to 2 am,During the day,1am,Rarely,1,Yes,Yes,Yes,Avoidance,No
+Rebecca Thomas,Male,German,Japanese,11 to midnight,midnight to 2 am,At night,2am,1 day per week,5,No,No,No,Confrontation,Yes
+Diane Neal,Male,Indian,"Spanish, French, Hindi",10 to 11pm,11 to midnight,At night,2am,Few days per week,3,No,Yes,No,Mediated discussion,No
+Samantha Jones,Male,Italian,Portuguese,9 to 10pm,midnight to 2 am,During the day,1am,Every day,2,No,No,Yes,Mediated discussion,Yes
+Jeffrey Ramirez,Male,Japanese,Italian,after 2am,midnight to 2 am,During the day,,1 day per week,2,No,No,Yes,Avoidance,Yes
+William Shaw,Male,Indian,"French, Hindi",10 to 11pm,midnight to 2 am,Never,,Every day,4,Yes,No,Yes,Mediated discussion,No
+Ruth Porter,Male,French,"French, German",11 to midnight,11 to midnight,At night,2am,Few days per week,4,No,Yes,Yes,Mediated discussion,No
+Cynthia Rivera,Female,Italian,"Italian, German",10 to 11pm,11 to midnight,At night,,Every day,1,No,No,No,Mediated discussion,Yes
+Latoya Walters,Female,Chinese,Portuguese,Midnight to 2 am,midnight to 2 am,During the day,Midnight,Few days per week,4,No,No,Yes,Confrontation,Yes
+Matthew Park,Female,French,"German, Portuguese, Spanish",10 to 11pm,11 to midnight,Never,1am,Few days per week,5,No,Yes,Yes,Avoidance,No
+Bonnie Reese,Female,French,"Italian, English, Hindi",9 to 10pm,after 2am,Never,,1 day per week,4,No,Yes,Yes,Confrontation,Yes
+Peter Smith,Female,Canadian,French,9 to 10pm,10 to 11pm,During the day,10pm,Every day,1,No,Yes,Yes,Mediated discussion,No
+Stanley Clayton,Female,French,"English, Hindi",after 2am,10 to 11pm,During the day,10pm,Rarely,4,Yes,Yes,No,Confrontation,No
+Lance Hansen,Other,American,"Portuguese, Spanish, English",Midnight to 2 am,11 to midnight,Never,Midnight,Few days per week,2,Yes,Yes,No,Confrontation,Yes
+Daniel Bishop,Other,German,"Hindi, English",Midnight to 2 am,11 to midnight,Never,10pm,Every day,1,Yes,No,No,Avoidance,No
+Alexander Roth,Female,American,Japanese,after 2am,10 to 11pm,At night,,1 day per week,1,Yes,Yes,No,Avoidance,No
+Emily Petty,Male,German,"German, Mandarin, Italian",9 to 10pm,midnight to 2 am,During the day,11pm,Rarely,5,Yes,No,No,Mediated discussion,Yes
+Frederick Alexander,Other,Italian,English,Midnight to 2 am,midnight to 2 am,During the day,2am,1 day per week,2,No,Yes,No,Mediated discussion,No
+Jamie Brown,Male,Japanese,"Portuguese, German, Spanish",10 to 11pm,after 2am,Never,,Few days per week,5,No,Yes,Yes,Avoidance,Yes
+Carrie Richardson,Male,Brazilian,"Japanese, Hindi, Mandarin",11 to midnight,after 2am,Never,1am,Rarely,5,No,Yes,Yes,Mediated discussion,Yes
+Stanley Rowe,Male,American,"Spanish, Hindi",after 2am,after 2am,Never,Midnight,Few days per week,3,No,Yes,No,Mediated discussion,No
+Michelle Howard,Male,Italian,Japanese,10 to 11pm,10 to 11pm,At night,11pm,1 day per week,3,Yes,No,No,Avoidance,Yes
+Timothy Howard,Other,Spanish,"Spanish, French",10 to 11pm,11 to midnight,During the day,1am,Few days per week,2,Yes,Yes,Yes,Avoidance,No
+Heather Wang,Other,Italian,Spanish,10 to 11pm,11 to midnight,Never,Midnight,1 day per week,5,No,No,Yes,Mediated discussion,Yes
+Amy Hamilton,Female,Canadian,Spanish,10 to 11pm,after 2am,At night,11pm,Few days per week,1,Yes,Yes,Yes,Confrontation,No
+Jerry Smith,Male,Canadian,"Hindi, Japanese, German",10 to 11pm,midnight to 2 am,Never,11pm,Every day,2,Yes,No,No,Mediated discussion,Yes
+Jeffrey White,Female,Spanish,English,after 2am,midnight to 2 am,During the day,,1 day per week,4,Yes,Yes,No,Mediated discussion,No
+Lindsay Baldwin,Female,German,Portuguese,10 to 11pm,11 to midnight,Never,10pm,Every day,1,No,Yes,No,Avoidance,Yes
+Lisa Ochoa,Other,German,"Italian, German, Spanish",Midnight to 2 am,midnight to 2 am,At night,1am,1 day per week,2,No,Yes,No,Confrontation,Yes
+Richard Thomas,Female,Brazilian,"Spanish, English",11 to midnight,after 2am,Never,,Few days per week,5,No,Yes,Yes,Avoidance,Yes
+Stephanie Martinez,Other,French,"French, Mandarin, German",10 to 11pm,midnight to 2 am,At night,10pm,1 day per week,4,No,Yes,No,Confrontation,Yes
+Beth Arnold,Other,Brazilian,English,10 to 11pm,10 to 11pm,During the day,,Rarely,4,No,No,No,Avoidance,No
+Adriana Steele,Other,Brazilian,"Mandarin, Spanish, Portuguese",after 2am,11 to midnight,Never,1am,1 day per week,4,No,No,No,Mediated discussion,Yes
+Haley Thompson,Male,German,"German, Spanish, Portuguese",10 to 11pm,10 to 11pm,At night,1am,Every day,2,Yes,No,Yes,Mediated discussion,Yes
+Eric Bailey,Female,Indian,"Japanese, Italian",Midnight to 2 am,midnight to 2 am,During the day,10pm,Few days per week,4,No,Yes,No,Mediated discussion,No
+Nicholas Vargas,Other,Spanish,"German, French",10 to 11pm,after 2am,During the day,Midnight,Rarely,5,Yes,No,No,Avoidance,Yes
+Yvonne Baker,Other,Spanish,"Japanese, Italian, Portuguese",Midnight to 2 am,after 2am,During the day,11pm,Rarely,1,No,Yes,No,Mediated discussion,No
+Charles Figueroa,Other,Brazilian,"Hindi, Portuguese",after 2am,midnight to 2 am,During the day,10pm,Rarely,4,Yes,Yes,No,Confrontation,No
+Robert Pruitt,Female,American,Spanish,11 to midnight,after 2am,Never,,1 day per week,2,No,Yes,Yes,Confrontation,No
+Kimberly Gonzales,Female,French,Hindi,11 to midnight,after 2am,Never,11pm,Few days per week,2,No,No,No,Mediated discussion,Yes
+Sarah Sutton,Female,Chinese,Mandarin,Midnight to 2 am,after 2am,During the day,11pm,Every day,1,Yes,No,No,Confrontation,Yes
+Tony Willis,Female,German,"Portuguese, German",11 to midnight,10 to 11pm,During the day,Midnight,Every day,3,Yes,No,Yes,Confrontation,No
+Lauren Hamilton,Other,Canadian,"Mandarin, Portuguese, Spanish",11 to midnight,10 to 11pm,At night,1am,Few days per week,2,Yes,No,Yes,Mediated discussion,No
+Grant Fisher,Male,Indian,Spanish,10 to 11pm,after 2am,Never,,Rarely,2,Yes,No,Yes,Confrontation,Yes
+Chris Sheppard,Other,Brazilian,"Hindi, French",10 to 11pm,midnight to 2 am,During the day,Midnight,Every day,1,No,Yes,No,Mediated discussion,No
+Nicole Rodriguez,Female,German,"Japanese, Italian, Portuguese",11 to midnight,midnight to 2 am,During the day,11pm,1 day per week,5,Yes,Yes,No,Avoidance,No
+John Sullivan,Male,Italian,"Mandarin, Italian",9 to 10pm,midnight to 2 am,Never,11pm,Every day,4,No,Yes,No,Avoidance,No
+Anthony Caldwell,Other,Japanese,"Portuguese, Spanish",10 to 11pm,after 2am,At night,11pm,Rarely,3,No,No,Yes,Confrontation,Yes
+Kathleen Garcia,Male,American,English,after 2am,11 to midnight,During the day,Midnight,1 day per week,2,Yes,Yes,No,Mediated discussion,Yes
+Jerry Farley,Male,Japanese,"French, English, Spanish",Midnight to 2 am,10 to 11pm,During the day,11pm,Every day,3,Yes,Yes,No,Mediated discussion,No
+Krista Vargas,Male,Chinese,"Mandarin, Spanish",after 2am,after 2am,Never,11pm,Every day,3,Yes,No,No,Confrontation,Yes
+Richard Mendoza,Other,Spanish,"French, English, Portuguese",9 to 10pm,10 to 11pm,At night,10pm,1 day per week,5,No,Yes,No,Avoidance,Yes
+Jacob Huff,Male,American,Mandarin,Midnight to 2 am,10 to 11pm,Never,11pm,1 day per week,5,No,Yes,No,Confrontation,Yes
+Elizabeth Duran,Other,German,"Japanese, Italian",after 2am,midnight to 2 am,At night,1am,Few days per week,4,No,No,No,Mediated discussion,No
+Courtney Nelson,Male,Indian,Mandarin,Midnight to 2 am,10 to 11pm,Never,11pm,1 day per week,4,Yes,Yes,No,Avoidance,Yes
+Cheryl Coleman,Male,Indian,"Japanese, Italian",after 2am,midnight to 2 am,During the day,Midnight,Rarely,2,Yes,No,Yes,Confrontation,No
+Laura Pierce,Male,Brazilian,Italian,10 to 11pm,11 to midnight,Never,Midnight,Few days per week,5,No,Yes,Yes,Mediated discussion,Yes
+Steven Walton,Female,Italian,"Portuguese, Japanese",after 2am,midnight to 2 am,Never,1am,Every day,1,Yes,Yes,Yes,Confrontation,Yes
+Margaret Mayer,Female,American,"Portuguese, French, Hindi",after 2am,midnight to 2 am,Never,2am,Rarely,2,No,No,Yes,Mediated discussion,Yes
+Marie Glenn,Other,Canadian,"Mandarin, Spanish",10 to 11pm,midnight to 2 am,Never,2am,Rarely,2,Yes,Yes,Yes,Confrontation,Yes
+Sara Olson,Female,Spanish,"Mandarin, Spanish",11 to midnight,10 to 11pm,Never,2am,1 day per week,2,No,No,Yes,Confrontation,No
+Melanie Henry,Female,Chinese,"Portuguese, Italian, Hindi",10 to 11pm,midnight to 2 am,At night,2am,Rarely,5,Yes,No,Yes,Mediated discussion,Yes
+Jason Smith,Female,Brazilian,"Hindi, Italian, Portuguese",10 to 11pm,11 to midnight,During the day,2am,Every day,4,Yes,Yes,No,Mediated discussion,Yes
+Ryan Collins,Female,Italian,Spanish,10 to 11pm,11 to midnight,Never,1am,Rarely,5,Yes,No,No,Avoidance,No
+Michael White,Other,Brazilian,"German, English, Hindi",Midnight to 2 am,11 to midnight,Never,1am,Every day,5,No,Yes,No,Mediated discussion,Yes
+Michael Drake,Other,Indian,"Spanish, German, Hindi",Midnight to 2 am,10 to 11pm,At night,Midnight,Every day,4,Yes,No,Yes,Confrontation,Yes
+Jessica Johnson,Other,Italian,"English, German, French",after 2am,after 2am,At night,1am,Every day,1,Yes,No,No,Mediated discussion,Yes
+Kenneth Alvarado,Other,German,"Hindi, English",Midnight to 2 am,11 to midnight,Never,1am,Every day,2,No,No,Yes,Avoidance,No
+Latoya Kennedy,Male,Japanese,"Spanish, Japanese",Midnight to 2 am,10 to 11pm,During the day,10pm,Few days per week,5,Yes,Yes,Yes,Confrontation,Yes
+Holly Callahan,Female,American,"Mandarin, Japanese, English",11 to midnight,after 2am,At night,10pm,1 day per week,1,No,Yes,No,Confrontation,Yes
+Craig Alvarez,Male,Indian,"English, Mandarin, French",9 to 10pm,11 to midnight,Never,2am,Every day,3,Yes,No,No,Confrontation,No
+Daniel Mclean,Male,Brazilian,"Mandarin, German, Italian",10 to 11pm,midnight to 2 am,Never,,Few days per week,4,No,No,Yes,Mediated discussion,No
+Cynthia Ponce,Male,Italian,"German, English, Spanish",11 to midnight,11 to midnight,At night,10pm,Few days per week,4,Yes,Yes,No,Avoidance,Yes
+Mark Osborn,Female,Chinese,"Spanish, Hindi, English",11 to midnight,midnight to 2 am,At night,11pm,1 day per week,5,Yes,No,No,Confrontation,No
+Amy Roberts,Female,Spanish,"English, Japanese",after 2am,10 to 11pm,At night,1am,Every day,3,Yes,No,No,Confrontation,Yes
+Terri Jones,Other,American,"Italian, Mandarin",9 to 10pm,after 2am,Never,2am,Rarely,4,Yes,Yes,No,Avoidance,No
+Joshua Cooper,Other,Italian,"Hindi, German",Midnight to 2 am,after 2am,Never,Midnight,1 day per week,2,No,No,Yes,Mediated discussion,No
+Lori Hunter,Female,French,Spanish,9 to 10pm,midnight to 2 am,At night,10pm,Few days per week,1,No,No,Yes,Avoidance,Yes
+Kim Graham,Male,American,"Japanese, Spanish",11 to midnight,after 2am,During the day,Midnight,Every day,5,Yes,No,Yes,Mediated discussion,No
+Julia Harding,Other,Canadian,"Italian, Spanish, French",11 to midnight,11 to midnight,At night,11pm,Few days per week,4,No,No,No,Confrontation,No
+Elizabeth Wagner,Male,Brazilian,Spanish,9 to 10pm,midnight to 2 am,Never,10pm,Every day,3,No,No,No,Avoidance,Yes
+Nichole Kline,Female,French,"German, Mandarin, French",11 to midnight,10 to 11pm,During the day,11pm,Few days per week,3,Yes,No,Yes,Confrontation,No
+Frank Johnson,Female,Canadian,"Spanish, Japanese, Hindi",9 to 10pm,10 to 11pm,During the day,10pm,1 day per week,4,No,No,Yes,Avoidance,Yes
+Steve Young,Male,Spanish,"Portuguese, French, Mandarin",10 to 11pm,10 to 11pm,During the day,,Few days per week,2,Yes,No,No,Mediated discussion,Yes
+Isaac Johnson,Other,French,"English, German",10 to 11pm,10 to 11pm,At night,2am,Every day,1,No,No,Yes,Mediated discussion,No
+James Burke,Male,Italian,"English, German",10 to 11pm,10 to 11pm,At night,2am,Every day,2,No,Yes,Yes,Mediated discussion,No
+Heather Bridges,Other,Canadian,"French, Spanish",after 2am,11 to midnight,During the day,10pm,Rarely,4,No,Yes,Yes,Confrontation,Yes
+Ann Medina,Female,Indian,"German, Japanese, Spanish",10 to 11pm,10 to 11pm,Never,2am,Every day,2,No,No,No,Confrontation,No
+Michael Soto,Other,Canadian,Italian,10 to 11pm,after 2am,At night,1am,Rarely,1,Yes,Yes,No,Confrontation,Yes
+Heidi Hart,Other,Italian,"Portuguese, Spanish",11 to midnight,after 2am,Never,11pm,Rarely,1,No,Yes,Yes,Avoidance,Yes
+Amanda Harris,Female,French,"English, German, Japanese",Midnight to 2 am,after 2am,At night,2am,1 day per week,4,Yes,No,No,Confrontation,No
+Alyssa Short,Male,Canadian,"Portuguese, French, Hindi",10 to 11pm,11 to midnight,At night,11pm,1 day per week,5,No,No,Yes,Confrontation,No
+Joan Young,Female,Brazilian,Hindi,9 to 10pm,midnight to 2 am,During the day,,Few days per week,3,Yes,No,No,Avoidance,No
+Kristin Ross,Other,Spanish,"Japanese, German",11 to midnight,10 to 11pm,At night,Midnight,1 day per week,5,Yes,Yes,Yes,Avoidance,Yes
+Clayton Black,Male,Japanese,"French, Japanese",after 2am,midnight to 2 am,Never,2am,Few days per week,5,Yes,No,Yes,Avoidance,Yes
+Brooke Allison,Female,Canadian,German,10 to 11pm,midnight to 2 am,Never,,Rarely,1,Yes,Yes,Yes,Mediated discussion,Yes
+Dana Sampson,Male,Italian,"Italian, English, Portuguese",11 to midnight,midnight to 2 am,Never,,1 day per week,5,No,No,No,Confrontation,No
+Katherine Griffith,Female,German,"English, Japanese",after 2am,10 to 11pm,At night,1am,Rarely,3,No,No,No,Avoidance,Yes
+Gloria Lee,Other,Indian,Hindi,10 to 11pm,midnight to 2 am,At night,1am,Rarely,3,Yes,Yes,No,Confrontation,No
+Andrew Ramirez,Other,Spanish,English,11 to midnight,after 2am,At night,10pm,Few days per week,3,Yes,Yes,Yes,Confrontation,No
+Richard Clayton,Other,American,"Spanish, French, Portuguese",9 to 10pm,after 2am,During the day,2am,1 day per week,1,Yes,Yes,No,Avoidance,Yes
+Nancy Vazquez,Female,American,"German, Japanese, Portuguese",11 to midnight,10 to 11pm,At night,Midnight,1 day per week,5,No,Yes,No,Mediated discussion,Yes
+Jimmy Li,Female,Canadian,"French, English, Italian",10 to 11pm,11 to midnight,At night,2am,Few days per week,5,No,No,Yes,Mediated discussion,Yes
+Heather Alexander,Other,Chinese,"Japanese, Portuguese",after 2am,after 2am,During the day,Midnight,Every day,4,Yes,Yes,Yes,Avoidance,No
+Victoria Garza,Other,German,"Portuguese, Japanese, English",10 to 11pm,midnight to 2 am,During the day,1am,Few days per week,2,No,Yes,Yes,Confrontation,Yes
+Bryce Randall,Male,Italian,"German, English",after 2am,midnight to 2 am,Never,2am,1 day per week,3,No,No,No,Confrontation,Yes
+Chelsea Alvarez,Male,Spanish,"Hindi, Japanese, Mandarin",10 to 11pm,after 2am,At night,2am,Rarely,2,Yes,Yes,Yes,Confrontation,Yes
+Donna Hatfield,Male,Italian,"Portuguese, Italian",11 to midnight,midnight to 2 am,Never,2am,Rarely,5,No,No,Yes,Mediated discussion,No
+Jessica Becker,Male,American,"Spanish, Italian, Mandarin",Midnight to 2 am,after 2am,Never,11pm,Few days per week,3,Yes,Yes,Yes,Avoidance,No
+Kenneth Gonzales,Male,Indian,"Hindi, German",9 to 10pm,midnight to 2 am,Never,11pm,Every day,1,No,No,No,Confrontation,Yes
+Crystal Johnson,Other,Japanese,"German, English",9 to 10pm,11 to midnight,During the day,1am,Few days per week,5,Yes,Yes,Yes,Confrontation,Yes
+Melissa Burton,Female,Indian,"French, German, Spanish",10 to 11pm,11 to midnight,At night,Midnight,Every day,2,Yes,Yes,Yes,Confrontation,No
+Nicholas Lester,Other,German,"Mandarin, Spanish",after 2am,11 to midnight,During the day,11pm,Few days per week,3,No,No,Yes,Confrontation,Yes
+Ryan Sanchez,Other,French,Spanish,10 to 11pm,midnight to 2 am,Never,10pm,Every day,4,Yes,No,Yes,Mediated discussion,Yes
+Kathleen Howard,Other,French,"Portuguese, English, German",after 2am,11 to midnight,Never,11pm,Every day,1,Yes,No,Yes,Avoidance,No
+Robert Boyer,Female,Indian,"Mandarin, German",10 to 11pm,midnight to 2 am,Never,2am,Rarely,3,Yes,No,Yes,Confrontation,Yes
+John Davis,Male,Chinese,"Italian, Mandarin, Japanese",9 to 10pm,after 2am,Never,,Rarely,5,No,No,No,Avoidance,Yes
+James Jones,Female,Brazilian,"Italian, French, Spanish",Midnight to 2 am,midnight to 2 am,Never,Midnight,Rarely,2,Yes,Yes,No,Avoidance,No
+Ryan Doyle,Male,Brazilian,Italian,Midnight to 2 am,11 to midnight,During the day,2am,Every day,1,No,Yes,No,Avoidance,Yes
+Thomas Sherman,Male,French,"English, Italian, German",Midnight to 2 am,after 2am,During the day,10pm,1 day per week,3,Yes,No,No,Mediated discussion,Yes
+Shirley Sawyer,Male,German,"Italian, German, French",11 to midnight,11 to midnight,Never,,Every day,2,No,No,Yes,Avoidance,No
+Rhonda Wilson,Male,Indian,Spanish,11 to midnight,midnight to 2 am,At night,10pm,1 day per week,2,Yes,Yes,Yes,Avoidance,No
+David Brooks,Other,Chinese,English,9 to 10pm,10 to 11pm,At night,,Rarely,3,Yes,No,Yes,Avoidance,Yes
+Maria Terry,Male,Spanish,German,11 to midnight,11 to midnight,During the day,11pm,1 day per week,2,Yes,No,No,Mediated discussion,Yes
+Timothy Cantrell,Male,Chinese,"Japanese, Hindi",10 to 11pm,10 to 11pm,Never,Midnight,1 day per week,3,Yes,Yes,No,Avoidance,Yes
+Valerie Hancock,Other,German,French,9 to 10pm,midnight to 2 am,Never,Midnight,Few days per week,5,No,No,Yes,Mediated discussion,Yes
+Brent Hansen,Female,Chinese,Hindi,10 to 11pm,10 to 11pm,At night,10pm,Rarely,4,No,Yes,No,Mediated discussion,No
+Brian Buckley,Female,French,German,9 to 10pm,10 to 11pm,At night,Midnight,Few days per week,4,No,No,Yes,Mediated discussion,No
+Brian Bradshaw,Other,French,"French, Japanese",9 to 10pm,after 2am,Never,11pm,Every day,1,No,No,Yes,Confrontation,No
+Timothy Rivera,Other,Japanese,"Italian, Mandarin",11 to midnight,midnight to 2 am,At night,11pm,Every day,3,Yes,Yes,Yes,Confrontation,Yes
+Ronnie Newton,Other,Indian,"English, French, Italian",after 2am,midnight to 2 am,During the day,Midnight,Every day,5,Yes,No,Yes,Avoidance,No
+Leslie Kennedy,Male,Chinese,"German, Spanish",9 to 10pm,midnight to 2 am,Never,2am,1 day per week,1,Yes,No,Yes,Mediated discussion,No
+Jesse Walker,Other,Indian,"German, Portuguese, Italian",after 2am,after 2am,During the day,11pm,Few days per week,3,No,No,No,Confrontation,No
+Kathryn Hamilton,Other,Brazilian,Portuguese,11 to midnight,after 2am,During the day,,Few days per week,2,Yes,No,No,Avoidance,No
+Jessica Dennis,Male,Italian,"Japanese, English",Midnight to 2 am,after 2am,At night,2am,1 day per week,5,Yes,Yes,Yes,Avoidance,Yes
+Timothy Chan,Male,Japanese,Mandarin,11 to midnight,11 to midnight,During the day,,Rarely,5,Yes,No,No,Avoidance,No
+Matthew Smith,Other,Chinese,Italian,10 to 11pm,after 2am,Never,,Every day,3,Yes,Yes,Yes,Avoidance,Yes
+Jon Anderson,Male,Canadian,"English, Portuguese",after 2am,after 2am,At night,10pm,Every day,2,Yes,No,No,Mediated discussion,Yes
+Michael Booker,Female,Italian,Japanese,9 to 10pm,after 2am,Never,10pm,Rarely,2,Yes,Yes,Yes,Avoidance,Yes
+Christina Smith,Female,Brazilian,German,10 to 11pm,after 2am,At night,10pm,Every day,3,No,No,Yes,Confrontation,Yes
+Christina Morales,Female,Canadian,"Japanese, Spanish",Midnight to 2 am,11 to midnight,Never,,Few days per week,1,No,Yes,No,Confrontation,No
+Taylor Lopez,Female,Brazilian,"Japanese, German, Spanish",11 to midnight,midnight to 2 am,During the day,10pm,1 day per week,2,Yes,No,Yes,Avoidance,Yes
+Tyrone Terry,Other,Brazilian,"Portuguese, English, French",11 to midnight,10 to 11pm,During the day,10pm,Few days per week,4,Yes,Yes,Yes,Avoidance,No
+Lori Hubbard,Male,German,Italian,10 to 11pm,midnight to 2 am,Never,,Few days per week,3,Yes,Yes,Yes,Avoidance,Yes
+Andrea Combs,Female,German,Portuguese,Midnight to 2 am,11 to midnight,At night,10pm,Rarely,5,No,Yes,Yes,Confrontation,No
+Alexandria Watson,Female,Canadian,"Mandarin, German",after 2am,after 2am,Never,Midnight,Rarely,4,Yes,No,Yes,Avoidance,No
+Christian Robertson,Other,Brazilian,French,10 to 11pm,11 to midnight,Never,11pm,1 day per week,3,Yes,No,No,Mediated discussion,Yes
+Samantha Robles,Other,Canadian,Portuguese,Midnight to 2 am,11 to midnight,During the day,,Few days per week,4,No,No,No,Mediated discussion,No
+Cathy Jones,Male,French,"Hindi, Japanese, Portuguese",10 to 11pm,10 to 11pm,Never,Midnight,1 day per week,2,Yes,Yes,Yes,Mediated discussion,No
+Dennis Kane,Male,Italian,"Japanese, Italian",10 to 11pm,after 2am,During the day,1am,1 day per week,2,Yes,No,No,Avoidance,Yes
+Aaron Harris,Male,French,Italian,11 to midnight,11 to midnight,Never,11pm,1 day per week,3,Yes,No,Yes,Mediated discussion,Yes
+Abigail Ware,Female,French,Italian,10 to 11pm,10 to 11pm,At night,,1 day per week,3,Yes,Yes,Yes,Confrontation,No
+Amanda Coffey,Other,Italian,"Japanese, French, German",9 to 10pm,after 2am,Never,Midnight,1 day per week,3,Yes,No,No,Avoidance,No
+Bruce Cross,Female,Indian,Japanese,11 to midnight,after 2am,During the day,2am,Every day,1,No,Yes,No,Confrontation,No
+Christopher Guzman,Male,Spanish,"English, Japanese",10 to 11pm,midnight to 2 am,During the day,Midnight,Every day,1,No,Yes,No,Avoidance,Yes
+Michael Walker,Female,Chinese,"Japanese, English",9 to 10pm,after 2am,During the day,Midnight,Every day,3,Yes,Yes,No,Confrontation,Yes
+Sara Ross,Male,Spanish,"Spanish, Mandarin, Japanese",after 2am,10 to 11pm,At night,Midnight,Rarely,4,No,Yes,Yes,Mediated discussion,No
+Amber Goodman,Male,Japanese,Mandarin,11 to midnight,10 to 11pm,Never,Midnight,Every day,2,No,Yes,Yes,Avoidance,Yes
+Robert Ramirez,Male,Canadian,Portuguese,11 to midnight,10 to 11pm,During the day,2am,1 day per week,4,No,Yes,Yes,Mediated discussion,No
+David Barron,Other,Italian,"German, Spanish, Hindi",Midnight to 2 am,11 to midnight,Never,Midnight,1 day per week,3,Yes,Yes,No,Avoidance,Yes
+Scott Diaz,Male,Indian,"Japanese, German, Spanish",11 to midnight,11 to midnight,During the day,1am,Few days per week,5,No,No,No,Mediated discussion,No
+Bruce Mcclain,Female,German,"Hindi, Mandarin, Japanese",11 to midnight,10 to 11pm,During the day,2am,Few days per week,2,No,No,Yes,Confrontation,Yes
+Christopher Hanson,Male,Japanese,French,10 to 11pm,after 2am,At night,,Every day,2,No,No,Yes,Avoidance,Yes
+Laura Martinez,Female,Italian,"English, Italian, Hindi",9 to 10pm,after 2am,Never,11pm,Few days per week,5,Yes,Yes,Yes,Confrontation,No
+Tasha Gilmore,Female,Canadian,"Portuguese, French, German",9 to 10pm,11 to midnight,During the day,1am,Rarely,4,No,No,Yes,Mediated discussion,No
+Brandon Todd,Other,French,"German, Italian, Portuguese",11 to midnight,11 to midnight,Never,2am,1 day per week,5,Yes,No,Yes,Confrontation,Yes
+Tammie Price,Male,Japanese,"Mandarin, Hindi, Portuguese",11 to midnight,10 to 11pm,At night,,Few days per week,4,Yes,No,No,Mediated discussion,Yes
+Tabitha Pena,Female,Japanese,English,after 2am,midnight to 2 am,During the day,,Rarely,1,No,Yes,No,Mediated discussion,Yes
+Jack Sanchez,Female,Japanese,"German, Japanese, Mandarin",9 to 10pm,11 to midnight,At night,2am,Few days per week,3,Yes,No,Yes,Mediated discussion,No
+Michael Rangel,Other,French,Mandarin,9 to 10pm,midnight to 2 am,At night,10pm,1 day per week,5,No,Yes,Yes,Confrontation,Yes
+Aaron Petersen,Other,French,"Mandarin, Japanese",11 to midnight,11 to midnight,At night,2am,Every day,1,Yes,Yes,Yes,Mediated discussion,Yes
+Dustin Cortez,Female,Japanese,Japanese,Midnight to 2 am,midnight to 2 am,At night,1am,Every day,3,Yes,Yes,Yes,Avoidance,Yes
+Keith Leonard,Female,American,"German, Hindi",10 to 11pm,10 to 11pm,Never,11pm,1 day per week,5,No,Yes,No,Confrontation,Yes
+Jeremiah Stevens,Other,Spanish,"German, French",10 to 11pm,10 to 11pm,During the day,,Rarely,5,Yes,Yes,Yes,Confrontation,Yes
+Jacqueline Brown,Male,French,Portuguese,11 to midnight,11 to midnight,At night,Midnight,Rarely,5,Yes,Yes,No,Mediated discussion,Yes
+Crystal Wilson,Other,Italian,"Spanish, Italian, Portuguese",Midnight to 2 am,10 to 11pm,During the day,,Few days per week,5,Yes,No,No,Avoidance,No
+Michelle Santiago,Female,American,Spanish,10 to 11pm,after 2am,During the day,10pm,Few days per week,5,No,Yes,No,Mediated discussion,No
+Brian Lara,Other,Spanish,"Hindi, Japanese",10 to 11pm,10 to 11pm,During the day,10pm,Every day,1,Yes,Yes,Yes,Confrontation,Yes
+David Jones,Male,Canadian,English,after 2am,11 to midnight,Never,,1 day per week,5,No,No,Yes,Mediated discussion,Yes
+Kathryn Hart,Other,American,Hindi,Midnight to 2 am,midnight to 2 am,During the day,2am,Every day,3,Yes,Yes,Yes,Confrontation,Yes
+Kari Scott,Other,Brazilian,"Mandarin, Japanese",9 to 10pm,midnight to 2 am,Never,10pm,Every day,1,Yes,No,Yes,Confrontation,Yes
+Joseph Ford,Female,Indian,"Spanish, English, Japanese",after 2am,10 to 11pm,At night,1am,Every day,3,Yes,Yes,Yes,Confrontation,Yes
+Breanna Williams,Other,Indian,"German, Portuguese, Mandarin",11 to midnight,midnight to 2 am,During the day,Midnight,Rarely,1,No,Yes,No,Confrontation,Yes
+Timothy Carter,Male,Brazilian,French,9 to 10pm,10 to 11pm,During the day,11pm,Few days per week,5,Yes,Yes,Yes,Mediated discussion,No
+Shawn Johnson,Other,French,English,10 to 11pm,10 to 11pm,During the day,10pm,Every day,2,Yes,Yes,No,Mediated discussion,No
+Matthew Hill,Male,Indian,"German, Mandarin, Hindi",11 to midnight,midnight to 2 am,During the day,11pm,1 day per week,5,Yes,Yes,Yes,Avoidance,No
+Christopher Schneider,Male,Spanish,"Japanese, Italian, German",after 2am,11 to midnight,During the day,1am,Rarely,2,No,Yes,No,Avoidance,Yes
+Danielle Walker,Male,Indian,"Spanish, French, Hindi",11 to midnight,after 2am,Never,Midnight,1 day per week,2,Yes,No,Yes,Confrontation,No
+Christina Gutierrez,Female,Spanish,"Mandarin, Japanese",10 to 11pm,10 to 11pm,Never,10pm,Rarely,5,Yes,No,Yes,Avoidance,Yes
+Danielle Leblanc,Female,German,French,after 2am,midnight to 2 am,Never,1am,Rarely,5,Yes,Yes,Yes,Mediated discussion,No
+Monica Malone,Male,Italian,"English, Spanish, Italian",9 to 10pm,10 to 11pm,At night,10pm,1 day per week,1,No,No,No,Mediated discussion,No
+Andrea Pace,Male,Spanish,"English, Portuguese, Japanese",11 to midnight,11 to midnight,During the day,1am,Rarely,4,No,No,No,Mediated discussion,Yes
+Adam Mccoy,Other,Canadian,"Mandarin, German",9 to 10pm,midnight to 2 am,At night,11pm,1 day per week,4,Yes,Yes,Yes,Confrontation,Yes
+Stephen Harrell,Female,Japanese,"Mandarin, Japanese, Hindi",Midnight to 2 am,10 to 11pm,Never,10pm,Every day,3,Yes,No,Yes,Avoidance,Yes
+Paul Bryant,Female,Japanese,"French, Portuguese",after 2am,after 2am,At night,Midnight,Few days per week,4,Yes,Yes,No,Avoidance,Yes
+Clinton Fitzgerald,Female,French,"Japanese, English",10 to 11pm,10 to 11pm,At night,11pm,1 day per week,3,Yes,No,Yes,Mediated discussion,No
+Christopher Ross,Other,Italian,Italian,11 to midnight,11 to midnight,At night,1am,Every day,2,No,Yes,No,Avoidance,No
+Shannon Howard,Female,Chinese,"Japanese, French",10 to 11pm,midnight to 2 am,During the day,11pm,Few days per week,1,Yes,No,No,Confrontation,No
+Robert Brown,Male,Brazilian,Portuguese,10 to 11pm,after 2am,At night,11pm,Few days per week,1,Yes,Yes,No,Mediated discussion,Yes
+Tanya Gentry,Other,Chinese,"Mandarin, Japanese, English",after 2am,after 2am,During the day,,1 day per week,1,No,No,No,Mediated discussion,Yes
+Barbara Burns,Other,German,"Portuguese, German, Japanese",9 to 10pm,10 to 11pm,Never,2am,1 day per week,5,Yes,No,Yes,Mediated discussion,No
+Christy Bennett,Male,Indian,"German, Japanese, Hindi",after 2am,midnight to 2 am,During the day,2am,Few days per week,3,Yes,Yes,No,Avoidance,No
+Melissa Valdez,Female,American,"Portuguese, Hindi",Midnight to 2 am,10 to 11pm,Never,10pm,Few days per week,2,Yes,Yes,No,Mediated discussion,No
+Robert Allen,Male,Italian,"Portuguese, German, English",10 to 11pm,after 2am,Never,2am,Every day,3,No,Yes,Yes,Avoidance,No
+Erin Adams,Female,American,"German, Mandarin",10 to 11pm,midnight to 2 am,During the day,2am,Few days per week,4,Yes,No,No,Confrontation,Yes
+Garrett Harding,Male,American,French,after 2am,11 to midnight,Never,1am,Rarely,5,Yes,No,No,Avoidance,No
+Alison Smith,Male,German,Hindi,9 to 10pm,midnight to 2 am,At night,Midnight,Rarely,2,No,No,Yes,Confrontation,Yes
+Andrea Larson,Male,German,Hindi,11 to midnight,after 2am,During the day,1am,Few days per week,4,No,Yes,Yes,Avoidance,Yes
+Denise Daniels,Male,Spanish,"Portuguese, Japanese",Midnight to 2 am,after 2am,At night,11pm,Rarely,2,No,Yes,Yes,Avoidance,No
+Lori Wilson,Male,Japanese,"French, Italian",Midnight to 2 am,11 to midnight,During the day,1am,Every day,3,No,Yes,Yes,Avoidance,No
+Cynthia Mcbride,Other,Japanese,"Spanish, English, French",after 2am,after 2am,At night,1am,Few days per week,2,No,No,Yes,Avoidance,No
+Patrick Hernandez,Female,Canadian,"Italian, French, Portuguese",after 2am,10 to 11pm,Never,11pm,Every day,1,No,No,Yes,Confrontation,Yes
+Tamara Thomas,Male,Indian,"Hindi, Mandarin, German",after 2am,midnight to 2 am,At night,11pm,Few days per week,2,No,Yes,No,Confrontation,Yes
+Monica Hanna,Male,Spanish,Spanish,Midnight to 2 am,midnight to 2 am,Never,10pm,Few days per week,5,No,No,No,Confrontation,Yes
+Eduardo Madden,Other,German,Hindi,10 to 11pm,midnight to 2 am,At night,,Few days per week,3,Yes,No,Yes,Confrontation,Yes
+Danielle Wells,Female,Chinese,"Japanese, Portuguese",9 to 10pm,11 to midnight,During the day,2am,Every day,1,Yes,No,Yes,Avoidance,No
+Michael Alvarado,Other,Chinese,"Italian, French",9 to 10pm,after 2am,During the day,Midnight,Every day,3,Yes,Yes,Yes,Confrontation,No
+Robert Carter,Female,German,French,after 2am,midnight to 2 am,At night,11pm,Few days per week,3,Yes,Yes,No,Mediated discussion,No
+Sheila Case,Female,Brazilian,"Spanish, German, Italian",11 to midnight,after 2am,Never,10pm,Rarely,4,No,Yes,No,Mediated discussion,Yes
+Brandi Rogers,Female,Brazilian,"Mandarin, French",11 to midnight,11 to midnight,At night,1am,Few days per week,2,No,Yes,Yes,Confrontation,No
+Ana Cooper,Female,Italian,"Spanish, German",Midnight to 2 am,10 to 11pm,Never,,1 day per week,2,Yes,No,No,Confrontation,Yes
+Andrew Smith,Female,American,"German, Hindi",9 to 10pm,midnight to 2 am,During the day,,Rarely,4,Yes,Yes,Yes,Avoidance,Yes
+Hannah Harris,Female,American,"Portuguese, German, Spanish",Midnight to 2 am,10 to 11pm,During the day,11pm,Every day,3,Yes,Yes,No,Confrontation,No
+Thomas Hill,Female,German,German,after 2am,after 2am,During the day,2am,1 day per week,2,No,No,Yes,Avoidance,Yes
+Troy Santos,Male,Canadian,"Mandarin, French, Portuguese",Midnight to 2 am,10 to 11pm,During the day,,Rarely,3,No,No,Yes,Confrontation,No
+Monica King,Other,Canadian,Mandarin,9 to 10pm,11 to midnight,During the day,1am,Every day,2,No,Yes,Yes,Confrontation,Yes
+Renee Mitchell,Male,American,"Mandarin, Italian",11 to midnight,midnight to 2 am,At night,2am,Few days per week,1,Yes,Yes,No,Avoidance,No
+Linda Mccormick,Other,German,"Portuguese, Hindi",Midnight to 2 am,10 to 11pm,Never,,Few days per week,1,Yes,Yes,No,Confrontation,No
+Nicole Walters,Female,Indian,Hindi,9 to 10pm,midnight to 2 am,During the day,10pm,1 day per week,4,Yes,No,No,Avoidance,No
+Carrie Diaz,Female,Canadian,"German, Spanish",after 2am,after 2am,At night,1am,Few days per week,1,Yes,No,Yes,Confrontation,No
+David Mcfarland,Female,French,"Portuguese, Hindi",Midnight to 2 am,midnight to 2 am,At night,Midnight,Rarely,2,No,No,No,Avoidance,Yes
+Valerie Long,Other,Brazilian,Portuguese,9 to 10pm,midnight to 2 am,At night,11pm,Few days per week,3,No,Yes,No,Mediated discussion,No
+Jonathan Giles,Other,Italian,English,11 to midnight,10 to 11pm,During the day,2am,Rarely,2,Yes,Yes,No,Mediated discussion,No
+Jennifer Campbell,Female,Japanese,"German, French",after 2am,10 to 11pm,During the day,Midnight,1 day per week,2,Yes,Yes,Yes,Mediated discussion,No
+Kelly Padilla,Male,Italian,Spanish,after 2am,11 to midnight,At night,1am,Rarely,2,No,Yes,Yes,Avoidance,Yes
+Tyler Campbell,Other,Italian,"Italian, Japanese",9 to 10pm,11 to midnight,At night,,Few days per week,2,No,Yes,Yes,Mediated discussion,No
+Chelsea Miller,Female,Italian,"German, English, Portuguese",9 to 10pm,midnight to 2 am,At night,Midnight,Every day,3,Yes,Yes,No,Confrontation,No
+Valerie Garcia,Other,Brazilian,"English, French, Mandarin",9 to 10pm,after 2am,Never,Midnight,Every day,4,Yes,Yes,No,Mediated discussion,No
+Robert Davidson,Other,French,Portuguese,Midnight to 2 am,midnight to 2 am,Never,Midnight,Few days per week,3,Yes,No,No,Mediated discussion,No
+John Heath,Other,Canadian,German,10 to 11pm,midnight to 2 am,At night,11pm,Few days per week,4,No,Yes,Yes,Avoidance,Yes
+Julie Holt,Male,Indian,Mandarin,10 to 11pm,10 to 11pm,At night,1am,Rarely,4,Yes,No,No,Confrontation,No
+Mary Fry,Male,German,"Japanese, Italian",Midnight to 2 am,10 to 11pm,During the day,,Few days per week,3,Yes,No,No,Confrontation,No
+Gabrielle Brown,Male,Canadian,"Japanese, English",9 to 10pm,midnight to 2 am,Never,,Rarely,3,No,No,Yes,Avoidance,Yes
+William Perry,Female,Spanish,English,10 to 11pm,after 2am,At night,,Rarely,1,No,Yes,Yes,Confrontation,Yes
+Richard Thompson,Other,Brazilian,"English, Japanese, Portuguese",10 to 11pm,after 2am,At night,1am,Few days per week,1,Yes,No,Yes,Mediated discussion,Yes
+Alfred Bailey,Male,Canadian,"Spanish, German",after 2am,after 2am,At night,1am,1 day per week,5,Yes,Yes,Yes,Avoidance,No
+Natalie Edwards,Female,Spanish,Hindi,9 to 10pm,11 to midnight,During the day,1am,1 day per week,5,No,Yes,Yes,Avoidance,Yes
+Cindy Mills,Other,Canadian,Portuguese,Midnight to 2 am,midnight to 2 am,Never,2am,Rarely,2,No,No,No,Mediated discussion,No
+Emily Alvarez,Other,German,English,Midnight to 2 am,midnight to 2 am,During the day,,Few days per week,3,Yes,Yes,No,Mediated discussion,No
+John Schultz,Female,Japanese,"Spanish, Italian",Midnight to 2 am,midnight to 2 am,During the day,,Rarely,3,No,No,No,Confrontation,Yes
+April Jones,Other,German,"French, Spanish, Portuguese",Midnight to 2 am,midnight to 2 am,During the day,Midnight,Rarely,2,No,Yes,Yes,Mediated discussion,Yes
+Jeremy Bush,Other,American,English,11 to midnight,10 to 11pm,Never,,Few days per week,1,Yes,Yes,Yes,Confrontation,No
+April Cook,Male,Spanish,English,11 to midnight,11 to midnight,Never,1am,1 day per week,1,Yes,No,No,Confrontation,No
+Dawn Lucas,Female,Canadian,"French, Hindi, Japanese",9 to 10pm,11 to midnight,During the day,2am,Few days per week,2,No,No,Yes,Avoidance,No
+Johnny Watson,Other,German,French,Midnight to 2 am,after 2am,At night,2am,Every day,1,Yes,No,No,Mediated discussion,Yes
+Amanda Wallace,Male,Canadian,"Japanese, Hindi, Mandarin",after 2am,after 2am,At night,Midnight,Few days per week,4,No,No,Yes,Mediated discussion,No
+Danny Reeves,Male,Italian,"Portuguese, Mandarin, German",10 to 11pm,midnight to 2 am,Never,11pm,Rarely,2,Yes,Yes,No,Confrontation,No
+John Brandt,Male,Chinese,"Italian, English",10 to 11pm,after 2am,During the day,,1 day per week,2,Yes,Yes,No,Confrontation,Yes
+Carl Huber,Female,Japanese,"Italian, Mandarin",10 to 11pm,11 to midnight,At night,,1 day per week,4,Yes,No,Yes,Avoidance,No
+Robert Alvarez,Female,Indian,"English, French, Portuguese",Midnight to 2 am,after 2am,Never,10pm,Every day,3,Yes,Yes,Yes,Avoidance,Yes
+Steven Guerrero,Male,French,Mandarin,Midnight to 2 am,after 2am,At night,10pm,Rarely,2,No,Yes,Yes,Avoidance,No
+James Hernandez,Male,Chinese,English,10 to 11pm,10 to 11pm,At night,11pm,Rarely,1,Yes,Yes,Yes,Mediated discussion,Yes
+Janet Garcia,Female,Canadian,Japanese,11 to midnight,midnight to 2 am,At night,1am,Rarely,1,Yes,Yes,Yes,Mediated discussion,No
+Laurie Lam,Male,Indian,"German, Spanish, Mandarin",9 to 10pm,after 2am,During the day,11pm,Every day,5,Yes,Yes,No,Mediated discussion,Yes
+Jennifer Taylor,Other,Spanish,French,after 2am,after 2am,At night,1am,Rarely,5,No,No,No,Mediated discussion,Yes
+Christopher Olson,Female,French,"English, Italian, Spanish",Midnight to 2 am,midnight to 2 am,During the day,2am,Rarely,1,No,No,No,Mediated discussion,Yes
+Sara Anderson,Male,Brazilian,French,9 to 10pm,11 to midnight,During the day,,1 day per week,4,Yes,No,No,Confrontation,Yes
+Caitlin Anderson,Male,Brazilian,"Japanese, Hindi, English",10 to 11pm,10 to 11pm,During the day,11pm,1 day per week,5,Yes,No,No,Avoidance,Yes
+Emily Avila,Female,Canadian,"German, French, Italian",11 to midnight,11 to midnight,During the day,11pm,Every day,3,Yes,No,No,Avoidance,No
+Damon Williams,Male,French,English,11 to midnight,after 2am,Never,,1 day per week,5,No,Yes,No,Confrontation,No
+Heather Goodwin,Male,Chinese,"Mandarin, Japanese",after 2am,midnight to 2 am,During the day,1am,Rarely,5,Yes,Yes,No,Confrontation,No
+Zachary Rice,Female,Italian,"English, Mandarin, Italian",9 to 10pm,midnight to 2 am,During the day,1am,1 day per week,4,No,Yes,No,Avoidance,Yes
+Kevin Sparks,Other,Spanish,"Portuguese, English, German",11 to midnight,11 to midnight,Never,Midnight,Rarely,5,No,Yes,No,Avoidance,No
+Ann Johnson,Other,Brazilian,Japanese,10 to 11pm,after 2am,Never,10pm,Every day,2,Yes,Yes,Yes,Mediated discussion,Yes
+Sharon Barnes,Other,Japanese,"Japanese, Mandarin, Spanish",10 to 11pm,midnight to 2 am,Never,1am,1 day per week,2,No,No,Yes,Avoidance,Yes
+Jon Becker,Female,Italian,Japanese,10 to 11pm,midnight to 2 am,During the day,2am,Every day,5,Yes,Yes,Yes,Avoidance,Yes
+Bradley Johnson,Other,Chinese,"Japanese, Italian, Hindi",Midnight to 2 am,11 to midnight,Never,11pm,Few days per week,5,No,Yes,No,Avoidance,No
+Alexandra Becker,Female,Chinese,"Spanish, Italian, Hindi",after 2am,after 2am,During the day,Midnight,Rarely,4,Yes,No,No,Confrontation,Yes
+Jenna Waters,Other,Chinese,"English, Italian",after 2am,midnight to 2 am,Never,Midnight,Every day,4,Yes,No,Yes,Confrontation,No
+William Diaz,Other,Brazilian,"Spanish, French",11 to midnight,midnight to 2 am,During the day,11pm,Every day,1,No,No,Yes,Confrontation,No
+Kimberly Boyd,Female,American,German,9 to 10pm,midnight to 2 am,Never,Midnight,Rarely,5,Yes,Yes,Yes,Mediated discussion,Yes
+Heather Perez,Male,Japanese,"Japanese, Portuguese",after 2am,11 to midnight,At night,2am,1 day per week,4,No,No,No,Confrontation,Yes
+John Roy,Male,American,"Hindi, Italian",9 to 10pm,midnight to 2 am,During the day,11pm,1 day per week,2,No,Yes,Yes,Mediated discussion,Yes
+Kevin Wagner,Other,French,"German, Japanese",Midnight to 2 am,10 to 11pm,At night,Midnight,Every day,4,Yes,No,No,Mediated discussion,No
+Pamela Hamilton,Female,Chinese,"French, Mandarin",10 to 11pm,midnight to 2 am,Never,Midnight,Every day,1,No,Yes,Yes,Mediated discussion,No
+Charlene Johnson,Female,Japanese,"German, Italian",after 2am,midnight to 2 am,At night,Midnight,Rarely,1,Yes,Yes,Yes,Confrontation,Yes
+Laura Reilly,Female,French,Hindi,after 2am,after 2am,Never,,1 day per week,3,No,No,Yes,Mediated discussion,Yes
+Sarah Carter,Male,Indian,"Italian, English, Portuguese",after 2am,10 to 11pm,Never,,Rarely,1,Yes,No,No,Avoidance,No
+Heather Buckley,Male,Japanese,"French, German",11 to midnight,after 2am,During the day,11pm,Few days per week,2,Yes,Yes,Yes,Confrontation,No
+Kristina Ruiz,Other,Brazilian,"Portuguese, French, Hindi",9 to 10pm,after 2am,Never,2am,Every day,3,No,Yes,Yes,Avoidance,Yes
+Rhonda Mendoza,Male,American,"Mandarin, Spanish",after 2am,10 to 11pm,During the day,Midnight,Every day,5,No,No,No,Confrontation,No
+Deanna Rosales,Female,Chinese,"Portuguese, English, German",9 to 10pm,11 to midnight,At night,Midnight,Every day,5,Yes,Yes,Yes,Mediated discussion,No
+Jeanette Rhodes,Male,Chinese,"Hindi, Japanese, Italian",11 to midnight,11 to midnight,During the day,10pm,1 day per week,4,Yes,Yes,No,Mediated discussion,Yes
+Donna Sloan,Male,Spanish,"Japanese, German, Hindi",Midnight to 2 am,after 2am,During the day,Midnight,Few days per week,3,Yes,Yes,Yes,Confrontation,Yes
+Brian Montes,Other,German,Spanish,9 to 10pm,10 to 11pm,During the day,11pm,Every day,5,No,Yes,No,Avoidance,No
+Pamela Petersen,Male,Italian,"German, Spanish",10 to 11pm,10 to 11pm,Never,11pm,Few days per week,5,No,No,Yes,Mediated discussion,No
